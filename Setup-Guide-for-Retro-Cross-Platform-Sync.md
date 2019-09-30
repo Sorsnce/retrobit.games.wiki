@@ -1,4 +1,3 @@
-# Setup Guide for Retro Cross-Platform Sync
 This setup guide with take you step-by-step on setting up cross-platform (Android <-> Windows) cloud sync using existing technology.
 
 ### Prerequisites
